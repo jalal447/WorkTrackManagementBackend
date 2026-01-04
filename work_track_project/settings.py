@@ -73,16 +73,20 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'django.contrib.auth.middleware.AuthenticationMiddleware',
 ]
 
 CORS_ALLOWED_ORIGINS=[
-    "http://localhost:5173"
+    "http://localhost:5173",
+    "http://localhost:5174"
+
 ]
 
 CORS_ALLOW_CREDENTIALS= True
 
 CSRF_TRUSTED_ORIGINS=[
-    "http://localhost:5173"
+    "http://localhost:5173",
+    "http://localhost:5174"
 ]
 
 ROOT_URLCONF = 'work_track_project.urls'
